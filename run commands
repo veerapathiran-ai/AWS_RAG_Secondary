@@ -1,0 +1,4 @@
+#.\.venv\Scripts\Activate.ps1
+#python -m uvicorn Backend.main:app --reload --reload-dir Backend
+#.\.venv\Scripts\Activate.ps1
+#streamlit run frontend/app.py
